@@ -17,6 +17,10 @@ Remote server adalah server yang berada di lokasi fisik yang berbeda dari penggu
 
 3.start dan cek status service openssh
 
+![image](https://github.com/user-attachments/assets/f798c810-9cf1-4657-893d-5b7bddd08133)
+
+4.Gantilah Port ssh menjadi 40
+
 
 
 
