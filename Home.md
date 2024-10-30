@@ -28,6 +28,12 @@ _nano /etc/ssh/sshd_config_
 
 5.selanjutnya start dan cek status port ssh
 
+![image](https://github.com/user-attachments/assets/bb534be4-9ce3-4cd6-ab2d-cc86f477329d)
+
+6.Mengecek alamat ip
+
+
+
 
 
 
