@@ -46,7 +46,7 @@ _nano /etc/ssh/sshd_config_
 
 
 
-
+perangkat sudah bisa dikendalikan melalui metode SSH server.
 
 
 
