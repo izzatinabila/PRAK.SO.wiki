@@ -11,7 +11,7 @@ Remote server adalah server yang berada di lokasi fisik yang berbeda dari penggu
 ## Langkah-Langkah Remote Ubuntu Server dengan SSH
 1.Bukalah Ubuntu server
 2.Mengisntal Openssh dalam terminal ubuntu server
-https://github.com/izzatinabila/PRAK.SO/blob/main/Screenshot%202024-10-31%20020958.png
+
 
 
 
