@@ -33,6 +33,11 @@ _nano /etc/ssh/sshd_config_
 
 6.Mengecek alamat ip
 
+![image](https://github.com/user-attachments/assets/8a4b4e8a-c582-4a23-bfda-0b1c7523b424)
+
+7.Buka aplikasi Putty dan masukkan ip
+
+
 
 
 
