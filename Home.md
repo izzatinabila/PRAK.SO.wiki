@@ -20,7 +20,13 @@ Remote server adalah server yang berada di lokasi fisik yang berbeda dari penggu
 ![image](https://github.com/user-attachments/assets/f798c810-9cf1-4657-893d-5b7bddd08133)
 
 4.Gantilah Port ssh menjadi 40
+__
+_nano /etc/ssh/sshd_config_
 
+![image](https://github.com/user-attachments/assets/187a2a5a-43aa-41c9-be20-e96d4f4edd94)
+
+
+5.selanjutnya start dan cek status port ssh
 
 
 
