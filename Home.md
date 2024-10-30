@@ -13,7 +13,7 @@ Remote server adalah server yang berada di lokasi fisik yang berbeda dari penggu
 
 2.Mengisntal Openssh dalam terminal ubuntu server
 
-![image](https://github.com/user-attachments/assets/d1f0f7ba-29a3-4917-8cce-dc787db8bcb6)
+![image](https://github.com/user-attachments/assets/66614089-75b1-485b-a499-1ad0b9f4e63b)
 
 
 
