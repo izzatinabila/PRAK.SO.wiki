@@ -26,7 +26,8 @@ Remote server adalah server yang berada di lokasi fisik yang berbeda dari penggu
 __
 _nano /etc/ssh/sshd_config_
 
-![image](https://github.com/user-attachments/assets/ee72ff64-1d5c-47f3-9d6a-78f4ad274c4e)
+![image](https://github.com/user-attachments/assets/21af3804-e250-4df9-91f9-9c50eb457430)
+
 
 
 
