@@ -41,7 +41,8 @@ _nano /etc/ssh/sshd_config_
 
 7.Buka aplikasi Putty dan masukkan ip
 
-![image](https://github.com/user-attachments/assets/6bc48640-a2ee-42f0-b595-17f78321c839)
+![image](https://github.com/user-attachments/assets/3e7e989a-3176-4c3c-b8f4-86d058593db8)
+
 
 
 8.Setelah memasukkan ip akan keluar login
