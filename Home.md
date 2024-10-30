@@ -42,6 +42,7 @@ _nano /etc/ssh/sshd_config_
 
 8.Setelah memasukkan ip akan keluar login
 
+![image](https://github.com/user-attachments/assets/018f3dde-1372-4798-9b42-62c61ad372c1)
 
 
 
